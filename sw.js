@@ -1,5 +1,5 @@
-self.__PRECACHE__ = ["./","./.nojekyll","./assets/GLTFExporter-DvJNtIgj.js","./assets/NotoSansJP-sub-Dxpr_DLo.ttf","./assets/OBJExporter-DyF9MYqS.js","./assets/__vite-browser-external-BYdhicHK.js","./assets/html2canvas-DcWmblok.js","./assets/index-CQGzYeBb.js","./assets/index-CbYZAyG2.css","./assets/index.es-CYxUvaWy.js","./assets/jspdf.es.min-DhpRy_2V.js","./assets/localai.worker-CoKIQcaJ.js","./assets/node.browser-BaNbTiRU.js","./assets/node.browser-trKAMP9i.js","./assets/purify.es-CmFH7t8M.js","./assets/replicad_single-g5eiaENB.wasm","./assets/svg2pdf.es.min-DWOUsc3r.js","./icons/apple-touch-icon.png","./icons/favicon-64.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./index.html","./manifest.webmanifest"];
-self.__BUILD__ = "mwl2ta97";
+self.__PRECACHE__ = ["./","./.nojekyll","./assets/__vite-browser-external-CHeyyfPW.js","./assets/index-C2SwcByx.css","./assets/index-dMzEr2kT.js","./assets/replicad_single-g5eiaENB.wasm","./icons/apple-touch-icon.png","./icons/favicon-64.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./index.html","./manifest.webmanifest"];
+self.__BUILD__ = "mxiz1q8n";
 // GDC GOOD DESIGN CAD オフライン用 Service Worker
 // 一度開いたファイル（本体・CADエンジン・フォント）を端末に保存し、電波がなくても起動できるようにする
 // PRECACHE はビルド時に全ファイルの一覧へ置き換わる
